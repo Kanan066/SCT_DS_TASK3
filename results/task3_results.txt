@@ -1,0 +1,11 @@
+Accuracy: 0.9002506635210852
+
+Classification Report:
+              precision    recall  f1-score   support
+
+       False       0.91      0.98      0.95     11977
+        True       0.66      0.30      0.41      1587
+
+    accuracy                           0.90     13564
+   macro avg       0.79      0.64      0.68     13564
+weighted avg       0.88      0.90      0.88     13564
